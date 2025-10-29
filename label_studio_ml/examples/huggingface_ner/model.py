@@ -17,7 +17,7 @@ from functools import partial
 logger = logging.getLogger(__name__)
 _model: Optional[Pipeline] = None
 MODEL_DIR = os.getenv('MODEL_DIR', './results')
-BASELINE_MODEL_NAME = os.getenv('BASELINE_MODEL_NAME', 'dslim/bert-base-NER')
+BASELINE_MODEL_NAME = os.getenv('BASELINE_MODEL_NAME', 'marcyovian/indobert-church-extraction-document')
 FINETUNED_MODEL_NAME = os.getenv('FINETUNED_MODEL_NAME', 'finetuned_model')
 
 
